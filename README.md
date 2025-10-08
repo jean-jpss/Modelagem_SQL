@@ -1,9 +1,10 @@
-[README_COM_IMAGEM.md](https://github.com/user-attachments/files/22774128/README_COM_IMAGEM.md)
+[README_COMPLETO_ATUALIZADO.md](https://github.com/user-attachments/files/22786233/README_COMPLETO_ATUALIZADO.md)
 # 🗄️ Projeto Prático: Artigo do GitHub sobre Tipos de Dados e Regras na Modelagem SQL
 
 ## 📚 Sumário
 1. [Banco de Dados Definido](#banco-de-dados-definido)
-2. [Diferença entre Banco de Dados e Planilha](#diferença-entre-banco-de-dados-e-planilha)
+2. [Restrições em Banco de Dados](#restrições-em-banco-de-dados)
+3. [Diferença entre Banco de Dados e Planilha](#diferença-entre-banco-de-dados-e-planilha)
 3. [Tipos de Bancos de Dados](#tipos-de-bancos-de-dados)
 4. [Software de Banco de Dados](#software-de-banco-de-dados)
 5. [Sistema de Gerenciamento de Banco de Dados (DBMS)](#sistema-de-gerenciamento-de-banco-de-dados-dbms)
@@ -19,6 +20,58 @@
 ---
 
 ## 🧩 Banco de Dados Definido
+
+## ⚖️ Restrições em Banco de Dados
+
+Dentro de qualquer negócio, os dados devem, muitas vezes, aderir a certas restrições ou regras. Por exemplo, um número de funcionário deve ser único.  
+O **gerenciador de banco de dados (DBMS)** fornece restrições como forma de aplicar tais regras e manter a **integridade dos dados**.
+
+As restrições podem ser definidas:
+- Durante a criação da tabela (`CREATE TABLE`);
+- Ou posteriormente, com o comando `ALTER TABLE`.
+
+---
+
+### 🔒 Tipos de Restrições
+
+| Tipo | Descrição |
+|------|------------|
+| **NOT NULL** | Impede que valores nulos sejam inseridos em uma coluna. |
+| **UNIQUE** | Garante que valores em uma ou mais colunas não sejam duplicados. |
+| **PRIMARY KEY** | Identificador único para cada registro na tabela. |
+| **FOREIGN KEY** | Garante integridade referencial, ligando dados entre tabelas. |
+| **CHECK** | Restringe os valores que podem ser inseridos em uma coluna (ex: salário ≥ 20000). |
+| **Informacional** | Atributo não imposto diretamente pelo DBMS, mas útil para documentação. |
+
+---
+
+### 🧩 Integridade da Entidade
+Garante que cada linha em uma tabela seja única e identificável:
+
+- **PRIMARY KEY:** Identificador único de cada registro.  
+- **UNIQUE:** Impede duplicidade de valores em colunas importantes.  
+- **NOT NULL:** Evita que colunas essenciais fiquem sem valor.  
+
+---
+
+### 🔗 Integridade Referencial
+Mantém relacionamentos consistentes entre tabelas:
+
+- **FOREIGN KEY:** Cria vínculos entre registros em tabelas diferentes.  
+- **CASCADE:** Atualiza ou exclui dados relacionados automaticamente.  
+- **SET NULL / SET DEFAULT / RESTRICT:** Define ações alternativas para manter integridade.  
+
+---
+
+### 🧮 Integridade da Chave
+Assegura a **unicidade e identificação correta** dos dados:
+
+- **Chaves Candidatas:** Campos que poderiam ser chaves primárias.  
+- **Chaves Surrogadas:** Identificadores artificiais (exemplo: ID auto-incremento).  
+- **Chaves Naturais:** Identificadores baseados em dados reais (exemplo: CPF, matrícula).  
+
+---
+
 
 Um **banco de dados** é uma coleção organizada de informações estruturadas, normalmente armazenadas eletronicamente em um sistema de computador.  
 É geralmente controlado por um **sistema de gerenciamento de banco de dados (DBMS)**.  
@@ -171,7 +224,8 @@ Tipos de dados escalares suportados disponíveis em SQL:
 
 Modelo de banco de dados lógico para **Departamento Pessoal e Recursos Humanos**:
 
-![Modelo Lógico de Banco de Dados](./modelo_logico.png)
+![WhatsApp Image 2025-10-08 at 10 57 21](https://github.com/user-attachments/assets/642941fd-b28c-460f-ba2a-0356ef10850b)
+
 
 ---
 
