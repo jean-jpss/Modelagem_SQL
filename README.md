@@ -1,9 +1,202 @@
-# Modelagem_SQL
-Projeto prático: Artigo do GitHub sobre tipos de dados e regras na modelagem SQL
+[README_COM_IMAGEM.md](https://github.com/user-attachments/files/22774128/README_COM_IMAGEM.md)
+# 🗄️ Projeto Prático: Artigo do GitHub sobre Tipos de Dados e Regras na Modelagem SQL
 
-<p align="left">Hello World!!</p>
+## 📚 Sumário
+1. [Banco de Dados Definido](#banco-de-dados-definido)
+2. [Diferença entre Banco de Dados e Planilha](#diferença-entre-banco-de-dados-e-planilha)
+3. [Tipos de Bancos de Dados](#tipos-de-bancos-de-dados)
+4. [Software de Banco de Dados](#software-de-banco-de-dados)
+5. [Sistema de Gerenciamento de Banco de Dados (DBMS)](#sistema-de-gerenciamento-de-banco-de-dados-dbms)
+6. [MySQL Database](#mysql-database)
+7. [Uso de Bancos de Dados nos Negócios](#uso-de-bancos-de-dados-nos-negócios)
+8. [Desafios dos Bancos de Dados](#desafios-dos-bancos-de-dados)
+9. [Futuro dos Bancos de Dados e Bancos Autônomos](#futuro-dos-bancos-de-dados-e-bancos-autônomos)
+10. [Tipos de Dados (SQL)](#tipos-de-dados-sql)
+11. [Modelo Lógico](#modelo-lógico)
+12. [Código SQL do Modelo](#código-sql-do-modelo)
+13. [Fontes e Documentação](#fontes-e-documentação)
 
-###
+---
 
-<p align="left">Projeto prático: Artigo do GitHub sobre tipos de dados e regras na modelagem SQL<br>Banco de dados definido<br><br>Um banco de dados é uma coleção organizada de informações - ou dados - estruturadas, normalmente armazenadas eletronicamente em um sistema de computador. Um banco de dados é geralmente controlado por um sistema de gerenciamento de banco de dados (DBMS). Juntos, os dados e o DBMS, juntamente com os aplicativos associados a eles, são chamados de sistema de banco de dados, geralmente abreviados para apenas banco de dados.<br>Os dados nos tipos mais comuns de bancos de dados em operação atualmente são modelados em linhas e colunas em uma série de tabelas para tornar o processamento e a consulta de dados eficientes. Os dados podem ser facilmente acessados, gerenciados, modificados, atualizados, controlados e organizados. A maioria dos bancos de dados usa a linguagem de consulta estruturada (SQL) para escrever e consultar dados.<br>Qual é a diferença entre um banco de dados e uma planilha?<br>Bancos de dados e planilhas (como o Microsoft Excel) são modos convenientes de armazenar informações. As principais diferenças entre os dois são:<br>•	Como os dados são armazenados e manipulados<br>•	Quem pode acessar os dados<br>•	Quantos dados podem ser armazenados<br>As planilhas foram originalmente projetadas para um usuário e suas características refletem isso. São ótimos para um único usuário ou um pequeno número de usuários que não precisam fazer manipulação de dados muito complicada. Bancos de dados, por outro lado, são projetados para conter coleções muito maiores de informações organizadas - quantidades enormes, às vezes. Os bancos de dados permitem que vários usuários, ao mesmo tempo, acessem e consultem com rapidez e segurança os dados usando lógica e linguagem altamente complexas.<br><br>Tipos de bancos de dados<br>Existem muitos tipos diferentes de bancos de dados. O melhor banco de dados para uma organização específica depende de como a organização pretende usar os dados.<br>Bancos de dados relacionais<br>•	Bancos de dados relacionais se tornaram dominantes na década de 1980. Os itens em um banco de dados relacional são organizados como um conjunto de tabelas com colunas e linhas. A tecnologia de banco de dados relacional fornece a maneira mais eficiente e flexível de acessar informações estruturadas.<br>Bancos de dados orientados a objetos<br>•	As informações em um banco de dados orientado a objetos são representadas na forma de objetos, como na programação orientada a objetos.<br>Bancos de dados distribuídos<br>•	Um banco de dados distribuído consiste em dois ou mais arquivos localizados em sites diferentes. O banco de dados pode ser armazenado em vários computadores, localizados no mesmo local físico ou espalhados por diferentes redes.<br>Data warehouses<br>•	Um repositório central de dados, um data warehouse é um tipo de banco de dados projetado especificamente para consultas e análises rápidas.<br>Bancos de dados NoSQL<br>•	Um NoSQL, ou banco de dados não relacional, permite que dados não estruturados e semiestruturados sejam armazenados e manipulados (em contraste com um banco de dados relacional, que define como todos os dados inseridos no banco de dados devem ser compostos). Os bancos de dados NoSQL se tornaram populares à medida que os aplicativos web se tornaram mais comuns e mais complexos.<br>Bancos de dados gráficos<br>•	Um banco de dados gráfico armazena dados em termos de entidades e os relacionamentos entre entidades.<br>•	Bancos de dados OLTP. Um banco de dados OLTP é um banco de dados rápido e analítico projetado para um grande número de transações realizadas por vários usuários.<br>Esses são apenas alguns dos vários tipos de bancos de dados em uso atualmente. Outros bancos de dados menos comuns são adaptados para funções científicas, financeiras ou outras muito específicas. Além dos diferentes tipos de banco de dados, as mudanças nas abordagens de desenvolvimento de tecnologia e os avanços dramáticos, como a nuvem e a automação, estão impulsionando os bancos de dados em direções totalmente novas. Alguns dos mais recentes bancos de dados incluem<br>Bancos de dados de código aberto<br>•	Um sistema de banco de dados de código aberto é aquele cujo código-fonte é código aberto; esses bancos de dados podem ser bancos de dados SQL ou NoSQL.<br>Bancos de dados em nuvem<br>•	Um banco de dados em nuvem é uma coleção de dados, estruturados ou não estruturados, que residem em uma plataforma de computação em nuvem privada, pública ou híbrida. Existem dois tipos de modelos de banco de dados em nuvem: tradicional e banco de dados como serviço (DBaaS). Com o DBaaS, as tarefas administrativas e a manutenção são executadas por um provedor de serviços.<br>Banco de dados multimodelo<br>•	Bancos de dados multimodelo combinam diferentes tipos de modelos de banco de dados em um back-end único e integrado. Isso significa que eles podem acomodar vários tipos de dados.<br>Banco de dados de documentos/JSON<br>•	Projetado para armazenamento, recuperação e gerenciamento de informações orientadas a documentos, os bancos de dados de documentos são uma maneira moderna de armazenar dados no formato JSON, em vez de linhas e colunas.<br>Bancos de dados autônomos<br>•	Os bancos de dados independentes mais novos e inovadores (também conhecidos como bancos de dados autônomos) são baseados em nuvem e usam machine learning para automatizar o ajuste de banco de dados, segurança, backups, atualizações e outras tarefas de gerenciamento de rotina tradicionalmente executadas por administradores de banco de dados.<br>O que é um software de banco de dados?<br>O software de banco de dados é usado para criar, editar e manter arquivos e registros de banco de dados, facilitando a criação de arquivos e registros, entrada de dados, edição, atualização e relatórios de dados. O software também processa armazenamento de dados, backup e relatórios, controle multiacesso e segurança. A segurança forte do banco de dados é especialmente importante hoje, porque o roubo de dados se torna mais frequente. O software de banco de dados às vezes também é conhecido como "sistema de gerenciamento de banco de dados" (DBMS).<br>O software de banco de dados simplifica o gerenciamento de dados, permitindo que os usuários armazenem dados em um formulário estruturado e depois os acessem. Ele normalmente tem uma interface gráfica para ajudar a criar e gerenciar os dados e, em alguns casos, os usuários podem construir os próprios bancos de dados usando o software do banco de dados.<br>O que é um sistema de gerenciamento de banco de dados (DBMS)?<br>Um banco de dados normalmente requer um programa abrangente de banco de dados, conhecido como sistema de gerenciamento de banco de dados (DBMS). Um DBMS serve como uma interface entre o banco de dados e seus usuários finais ou programas, permitindo que os usuários recuperem, atualizem e gerenciem como as informações são organizadas e otimizadas. Um DBMS também facilita a supervisão e o controle de bancos de dados, permitindo uma variedade de operações administrativas, como monitoramento de desempenho, ajuste e backup e recuperação.<br>Alguns exemplos de softwares de bancos de dados populares ou DBMSs incluem MySQL, Microsoft Access, Microsoft SQL Server, FileMaker Pro, Oracle Database e dBASE.<br>O que é um MySQL Database?<br>MySQL é um sistema de gerenciamento de banco de dados relacional de código aberto baseado em SQL. Ele foi projetado e otimizado para aplicativos da web e pode ser executado em qualquer plataforma. Como surgiram requisitos novos e diferentes com a internet, o MySQL tornou-se a plataforma preferida para desenvolvedores da web e aplicativos baseados na web. Como foi projetado para processar milhões de consultas e milhares de transações, o MySQL é uma escolha popular para empresas de comércio eletrônico que precisam gerenciar várias transferências de dinheiro. A flexibilidade sob demanda é o principal recurso do MySQL.<br>O MySQL é o DBMS por trás de alguns dos principais sites e aplicativos baseados na web do mundo, incluindo Airbnb, Uber, LinkedIn, Facebook, Twitter e YouTube.<br>Uso de bancos de dados para aprimorar o desempenho e a tomada de decisões nos negócios<br>Com a coleta maciça de dados da Internet das Coisas, transformando a vida e o setor em todo o mundo, as empresas hoje têm acesso a mais dados do que nunca. Organizações inovadoras agora podem usar bancos de dados que vão além do armazenamento de dados e de transações básicas para analisar grandes quantidades de dados de vários sistemas. Ao usar bancos de dados e outras ferramentas de business intelligence e computação, as organizações aproveitam dados que coletam para executar funções com mais eficiência, possibilitar melhor tomada de decisões e serem mais rápidas e escalonáveis. A otimização do acesso e do throughput aos dados é fundamental para as empresas de hoje, pois há mais volume de dados a ser rastreado. É fundamental ter uma plataforma que possa oferecer o desempenho, a escala e a agilidade necessários às empresas à medida que crescem com o tempo.<br>O banco de dados autônomo está pronto para fornecer um impulso significativo a esses recursos. Como os bancos de dados autônomos automatizam processos manuais caros e demorados, eles liberam utilizadores de negócios para se tornarem mais proativos com seus dados. Por ter controle direto sobre a capacidade de criar e usar bancos de dados, os usuários ganham controle e autonomia enquanto mantêm importantes padrões de segurança.<br>Desafios do banco de dados<br>Os grandes bancos de dados empresariais atuais geralmente suportam consultas muito complexas e devem fornecer respostas quase instantâneas a essas consultas. Como resultado, os administradores de bancos de dados são constantemente chamados para empregar uma ampla variedade de métodos que ajudam a melhorar o desempenho. Alguns desafios comuns que eles enfrentam incluem:<br>•	Absorção de aumentos significativos no volume de dados. A explosão de dados provenientes de sensores, máquinas conectadas e dezenas de outras fontes mantém os administradores de bancos de dados lutando para gerenciar e organizar os dados de suas empresas com eficiência.<br>•	Garantia da segurança de dados. Violações de dados estão acontecendo em todos os lugares nos dias de hoje, e os hackers estão ficando mais inventivos. É mais importante do que nunca garantir que os dados estejam seguros, mas também acessíveis aos usuários.<br>•	Acompanhando a demanda. No atual ambiente de negócios de rápido movimento, as empresas precisam de acesso em tempo real aos seus dados para apoiar a tomada de decisões em tempo hábil e aproveitar novas oportunidades.<br>•	Gerenciamento e manutenção do banco de dados e da infraestrutura. Os administradores de banco de dados devem observar continuamente o banco de dados em busca de problemas e executar a manutenção preventiva, bem como aplicar atualizações e correções de software. À medida que os bancos de dados se tornam mais complexos e o volume de dados aumenta, as empresas enfrentam a despesa de contratar mais talentos para monitorar e ajustar seus bancos de dados.<br>•	Remoção de limites na escalabilidade. Uma empresa precisa crescer se quiser sobreviver, e seu gerenciamento de dados deve crescer junto com ela. Mas é muito difícil para os administradores de banco de dados prever a capacidade que a empresa precisará, principalmente com bancos de dados on-premise.<br>•	Garantir residência, soberania de dados ou requisitos de latência. Algumas organizações têm casos de uso mais adequados para sua execução on-premises. Nesses casos, os sistemas projetados pré-configurados e pré-otimizados para a execução do banco de dados são ideais.<br>Resolver todos esses desafios pode consumir muito tempo e impedir que os administradores de banco de dados executem mais funções estratégicas.<br>Como a tecnologia autônoma está aprimorando o gerenciamento de banco de dados<br>Os bancos de dados autônomos são a onda do futuro - e oferecem uma possibilidade intrigante para as organizações que desejam usar a melhor tecnologia de banco de dados disponível sem as dores de cabeça da execução e da operação dessa tecnologia.<br>Os bancos de dados autônomos usam tecnologia baseada em nuvem e machine learning para automatizar muitas das tarefas de rotina necessárias para gerenciar bancos de dados, como ajuste, segurança, backups, atualizações e outras tarefas de gerenciamento de rotina. Com essas tarefas tediosas automatizadas, os administradores de banco de dados ficam livres para fazer um trabalho mais estratégico. Os recursos autônomos de autocondução, autoproteção e autorreparo dos bancos de dados independentes estão prestes a revolucionar a forma como as empresas gerenciam e protegem seus dados, possibilitando vantagens de desempenho, custos mais baixos e segurança aprimorada.<br>Futuro dos bancos de dados e bancos de dados autônomos<br>O primeiro banco de dados autônomo foi anunciado no final de 2017, e vários analistas independentes do setor rapidamente reconheceram a tecnologia e seu impacto potencial na computação.<br>Um relatório da Wikibon de 2021 (PDF) elogiou a tecnologia de banco de dados autônomo, dizendo: “A Oracle tem, de longe, a melhor plataforma de banco de dados em nuvem de nível 1… a Wikibon acredita que a Oracle tem a nuvem mais forte plataforma de banco de dados com o Autonomous Database.”<br>E o Leadership Compass da KuppingerCole de 2021 (PDF) disse: "O Oracle Autonomous Database, que automatiza completamente os processos de provisionamento, gerenciamento, ajuste e atualização de instâncias de banco de dados sem qualquer tempo de inatividade, não apenas aumenta substancialmente a segurança e a conformidade de dados confidenciais armazenados nos Oracle Databases, como também apresenta um argumento convincente para mover esses dados para a Oracle Cloud. "Como o Oracle Autonomous Database é construído na arquitetura <br><br>altamente disponível e escalável do Oracle Exadata, é possível dimensionar facilmente a implementação do banco de dados conforme as necessidades crescem.</p>
+## 🧩 Banco de Dados Definido
 
+Um **banco de dados** é uma coleção organizada de informações estruturadas, normalmente armazenadas eletronicamente em um sistema de computador.  
+É geralmente controlado por um **sistema de gerenciamento de banco de dados (DBMS)**.  
+Juntos, os dados e o DBMS, juntamente com os aplicativos associados, são chamados de **sistema de banco de dados**.  
+
+Os dados em bancos de dados modernos são modelados em **linhas e colunas** em tabelas, tornando o processamento e a consulta mais eficientes.  
+A maioria utiliza **SQL (Structured Query Language)** para escrever e consultar informações.
+
+---
+
+## 📊 Diferença entre Banco de Dados e Planilha
+
+| Característica | Banco de Dados | Planilha |
+|----------------|----------------|-----------|
+| **Uso** | Projetado para múltiplos usuários e grandes volumes de dados | Ideal para um único usuário ou pequenas equipes |
+| **Manipulação de dados** | Através de lógica e linguagem estruturada (SQL) | Edição direta de células |
+| **Escalabilidade** | Altamente escalável e seguro | Limitado pelo software e pela capacidade do computador |
+| **Acesso simultâneo** | Permite múltiplos acessos simultâneos | Geralmente bloqueia durante o uso por outro usuário |
+
+---
+
+## 🗃️ Tipos de Bancos de Dados
+
+### 🔸 Relacionais
+Organizados em tabelas com colunas e linhas, sendo os mais usados desde os anos 1980.
+
+### 🔸 Orientados a Objetos
+Os dados são armazenados como **objetos**, refletindo a lógica da programação orientada a objetos.
+
+### 🔸 Distribuídos
+Compostos por dois ou mais arquivos localizados em sites diferentes, conectados em rede.
+
+### 🔸 Data Warehouses
+Repositórios centrais para **consultas e análises rápidas**.
+
+### 🔸 NoSQL
+Permitem dados **não estruturados ou semiestruturados**, ideais para aplicativos web modernos.
+
+### 🔸 Gráficos
+Armazenam informações em **entidades e relacionamentos**.
+
+### 🔸 OLTP (Processamento de Transações Online)
+Projetados para lidar com um grande número de transações simultâneas.
+
+### 🔸 Bancos de Dados em Nuvem e Multimodelo
+Integram diferentes tipos de modelos e funcionam em infraestrutura **cloud (DBaaS)**.
+
+### 🔸 Bancos de Dados Autônomos
+Baseados em **machine learning**, automatizam ajustes, segurança, backups e manutenção.
+
+---
+
+## 💻 Software de Banco de Dados
+
+O **software de banco de dados** é utilizado para criar, editar e gerenciar registros.  
+Ele processa armazenamento, backup, relatórios e controle de segurança.  
+Esses sistemas são conhecidos como **DBMS – Database Management Systems**.
+
+---
+
+## ⚙️ Sistema de Gerenciamento de Banco de Dados (DBMS)
+
+Um **DBMS** é o intermediário entre os dados e os usuários, permitindo:  
+- Recuperação e atualização de informações;  
+- Supervisão e controle de acesso;  
+- Monitoramento e otimização de desempenho.  
+
+**Exemplos populares:** MySQL, Oracle Database, Microsoft SQL Server, PostgreSQL, FileMaker Pro.
+
+---
+
+## 🐬 MySQL Database
+
+O **MySQL** é um sistema de gerenciamento de banco de dados relacional de **código aberto**, baseado em SQL.  
+Amplamente utilizado em **aplicações web**, ele é otimizado para desempenho e escalabilidade.  
+
+> Usado em grandes plataformas como **Airbnb, Uber, LinkedIn, Facebook, Twitter e YouTube**.
+
+---
+
+## 💼 Uso de Bancos de Dados nos Negócios
+
+Com o avanço da **Internet das Coisas (IoT)** e **Big Data**, as empresas acessam volumes cada vez maiores de informações.  
+Os bancos de dados permitem:  
+- Melhorar a eficiência operacional;  
+- Otimizar decisões estratégicas;  
+- Aumentar escalabilidade e controle;  
+- Analisar dados em tempo real para tomada de decisão.
+
+---
+
+## ⚠️ Desafios dos Bancos de Dados
+
+| Desafio | Descrição |
+|----------|------------|
+| **Crescimento exponencial dos dados** | Aumento contínuo do volume vindo de múltiplas fontes. |
+| **Segurança da informação** | Necessidade de proteger contra vazamentos e ataques cibernéticos. |
+| **Alta demanda de performance** | Consultas complexas exigem respostas instantâneas. |
+| **Manutenção e atualização** | Requer monitoramento constante e aplicação de correções. |
+| **Escalabilidade** | Infraestruturas precisam crescer junto com o negócio. |
+| **Latência e soberania de dados** | Algumas empresas exigem execução local por segurança e performance. |
+
+---
+
+## 🤖 Futuro dos Bancos de Dados e Bancos Autônomos
+
+Os **bancos de dados autônomos** representam a próxima geração de tecnologia, utilizando **IA e automação** para:  
+- Ajuste automático de desempenho;  
+- Autoproteção contra falhas;  
+- Autorreparo sem downtime.  
+
+Essas tecnologias reduzem custos operacionais e aumentam a segurança.  
+Relatórios como o da **Wikibon (2021)** e **KuppingerCole** destacam o **Oracle Autonomous Database** como referência no setor.
+
+> **Fonte:** [Oracle - O que é um Banco de Dados?](https://www.oracle.com/br/database/what-is-database/)
+
+---
+
+## 🧮 Tipos de Dados (SQL)
+
+Tipos de dados escalares suportados disponíveis em SQL:
+
+| Tipo de dados PL/SQL | Tipo de dados Db2 SQL | Descrição |
+|-----------------------|----------------------|------------|
+| `BINARY_INTEGER` | `NÚMERO INTEIRO` | Dados numéricos inteiros |
+| `BLOB` | `BLOB (4096)` | Dados binários |
+| `BOOLEAN` | `BOOLEAN` | Booleano lógico (verdadeiro ou falso) |
+| `CHAR (n)` | `CHAR (n)` | Cadeia de caracteres de comprimento fixo |
+| `CHAR VARIADO (n)` | `VARCHAR (n)` | Cadeia de caracteres de comprimento variável |
+| `CHARACTER (n)` | `CHARACTER (n)` | Dados de cadeia de caracteres fixos |
+| `CHARACTER VARIAR (n)` | `VARCHAR (n)` | Cadeia de caracteres variável de até *n* |
+| `CLOB (n)` | `CLOB (n)` | Objeto grande de caracteres |
+| `DATE` | `DATA` | Dados de data e hora |
+| `DEC (p, s)` | `DEC (p, s)` | Dados numéricos decimais com precisão *p* e escala *s* |
+| `DOUBLE` | `DOUBLE` | Número de ponto flutuante de precisão dupla |
+| `FLOAT (n)` | `REAL` / `DOUBLE` | Dados de ponto flutuante de precisão variável |
+| `INT` | `INT` | Inteiro de quatro bytes |
+| `NCHAR (n)` | `NCHAR (n)` | Cadeia de caracteres nacional de comprimento fixo |
+| `NUMBER (p, s)` | `NUMBER (p, s)` | Dados numéricos exatos |
+| `SMALLINT` | `SMALLINT` | Inteiro de dois bytes |
+| `TIMESTAMP (p)` | `TIMESTAMP (p)` | Data/hora com precisão de segundos fracionados |
+| `VARCHAR (n)` | `VARCHAR (n)` | Cadeia de caracteres variável |
+| `VARCHAR2 (n)` | `VARCHAR2 (n)` | Cadeia de caracteres UTF-32 variável |
+
+> **Fonte:** [IBM Docs – Tipos de Dados PL/SQL](https://www.ibm.com/docs/pt-br/db2/11.1.0?topic=plsql-data-types)
+
+---
+
+## 🗂️ Modelo Lógico
+
+Modelo de banco de dados lógico para **Departamento Pessoal e Recursos Humanos**:
+
+![Modelo Lógico de Banco de Dados](./modelo_logico.png)
+
+---
+
+## 💾 Código SQL do Modelo
+
+```sql
+CREATE TABLE CANDIDATOS (
+  ID_CANDIDATO INT PRIMARY KEY,
+  NOME VARCHAR(n) NOT NULL,
+  EMAIL INT NOT NULL,
+  TELEFONE INT NOT NULL,
+  CURRICULO VARCHAR(n) NOT NULL,
+  STATUS VARCHAR(n) NOT NULL,
+  DATA_CADASTRO DATE NOT NULL
+);
+```
+
+---
+
+## 📘 Fontes e Documentação
+
+- [W3Schools SQL Tutorial](https://www.w3schools.com/sql/)
+- [MySQL Documentation](https://dev.mysql.com/doc/refman/8.0/en/data-types.html)
+- [PostgreSQL Docs](https://www.postgresql.org/docs/current/datatype.html)
+- [Microsoft SQL Server Docs](https://docs.microsoft.com/en-us/sql/t-sql/data-types/)
+- [Oracle - O que é um Banco de Dados?](https://www.oracle.com/br/database/what-is-database/)
+- [IBM DB2 PL/SQL Data Types](https://www.ibm.com/docs/pt-br/db2/11.1.0?topic=plsql-data-types)
+- [BR Modelo Web](https://app.brmodeloweb.com/#!/publicview/68dd4a275c3dafedef248b59)
